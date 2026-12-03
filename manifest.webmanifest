@@ -1,15 +1,15 @@
 {
- "name": "تدريب صيادلة جدة 3",
- "short_name": "تدريب جدة 3",
- "description": "منصة تدريب الصيادلة الجدد — الدواء جدة 3",
+ "name": "NEMI — منصة التدريب",
+ "short_name": "NEMI",
+ "description": "NEMI — منصة تدريب الصيادلة",
  "lang": "ar",
  "dir": "rtl",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#2C2A6E",
- "theme_color": "#2C2A6E",
+ "background_color": "#0A1828",
+ "theme_color": "#0A1828",
  "icons": [
   {
    "src": "icons/icon-192.png",
